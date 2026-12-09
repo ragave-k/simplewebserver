@@ -98,7 +98,6 @@ print("My webserver is running...")
 httpd.serve_forever()
 
 
-
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-09 182402.png>)
 
